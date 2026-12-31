@@ -161,10 +161,13 @@ def format_recommendation(game: dict) -> str:
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     welcome = (
-        "👋 <b>Welcome to Hamama!</b>\n\n"
-        "Not sure what to play next? Hamama helps you discover games "
-        "across mobile, PC and console.\n\n"
-        "Tap the button below and get a game recommendation."
+        "אם הגעתם לכאן תהיו בטוחים שהגעתם לתחנה האחרונה שלכם לעולמי עולמים ❤️‍🔥\n\n"
+        "תכירו את הקבוע החדש שלכם 💚!\n\n"
+        "5G מתנה בקנייה ראשונית\n\n"
+        "להזמנות ומענה לחצו 👇\n\n"
+        "https://t.me/hamama1283\n\n"
+        "https://t.me/hamama1283\n\n"
+        "https://t.me/hamama1283"
     )
     await update.effective_message.reply_text(
         welcome,
