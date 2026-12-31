@@ -174,7 +174,6 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         await update.effective_message.reply_photo(
             photo=photo,
             caption=welcome,
-            reply_markup=main_keyboard(),
         )
 
 
