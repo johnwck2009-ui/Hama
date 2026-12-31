@@ -194,11 +194,6 @@ async def recommend(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     )
 
 
-async def post_init(application: Application) -> None:
-    # Publish the bot's About and Description in Telegram's bot profile.
-    await application.bot.set_my_short_description(short_description=ABOUT)
-    await application.bot.set_my_description(description=DESCRIPTION)
-
 
 def main() -> None:
     token = os.getenv("BOT_TOKEN")
@@ -208,7 +203,6 @@ def main() -> None:
     application = (
         Application.builder()
         .token(token)
-        .post_init(post_init)
         .build()
     )
     application.add_handler(CommandHandler("start", start))
