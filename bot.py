@@ -169,12 +169,13 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         "https://t.me/hamama1283\n\n"
         "https://t.me/hamama1283"
     )
-    await update.effective_message.reply_text(
-        welcome,
-        reply_markup=main_keyboard(),
-        parse_mode="HTML",
-        disable_web_page_preview=True,
-    )
+    image_path = os.path.join(os.path.dirname(__file__), "bb927326-accc-43da-9d0e-f7f2db8b9f5b.jpeg")
+    with open(image_path, "rb") as photo:
+        await update.effective_message.reply_photo(
+            photo=photo,
+            caption=welcome,
+            reply_markup=main_keyboard(),
+        )
 
 
 async def recommend(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
