@@ -11,11 +11,11 @@ from telegram.ext import (
 )
 
 BOT_NAME = "Hamama"
-ABOUT = "Hamama helps you discover games worth playing."
+ABOUT = "הכירו את הדבר החדש האהוב עליכם!"
 DESCRIPTION = (
-    "Looking for your next game? Hamama recommends a game from a curated "
-    "collection of popular and interesting titles across mobile, PC and console. "
-    "Tap Recommend a Game whenever you want a fresh suggestion."
+    "מחפשים את המשחק הבא שלכם? Hamama ממליצה לכם על משחק מתוך אוסף נבחר "
+    "של משחקים מעניינים ופופולריים למכשירים ניידים, למחשב ולקונסולות. "
+    "לחצו על כפתור המלצת המשחק בכל פעם שתרצו לקבל הצעה חדשה."
 )
 
 # Curated recommendations are stored locally. No external API or database is used.
@@ -143,7 +143,7 @@ logger = logging.getLogger(__name__)
 
 def main_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
-        [[InlineKeyboardButton("🎮 Recommend a Game", callback_data="recommend")]]
+        [[InlineKeyboardButton("🎮 המלץ על משחק", callback_data="recommend")]]
     )
 
 
